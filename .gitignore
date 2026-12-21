@@ -1,0 +1,6 @@
+﻿jupyter_env/
+jupyter_env312/
+chroma_db/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
